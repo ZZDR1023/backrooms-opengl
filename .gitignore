@@ -1,0 +1,30 @@
+# Build directories (Windows VS / CMake & Linux preview)
+build/
+build_*/
+out/
+cmake-build-*/
+
+# Visual Studio / IDE artifacts
+.vs/
+*.VC.db
+*.VC.opendb
+*.sln
+*.vcxproj*
+*.user
+*.suo
+*.aps
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.obj
+*.exe
+
+# Linux / macOS binaries & temp files
+Backrooms
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+Thumbs.db
